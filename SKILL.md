@@ -6,6 +6,11 @@ name: ks-detail
 description: "快手内容详情数据只读技能：关键词搜视频、博主作品与粉丝数据、视频评论，输出 JSON，不登录不发布。触发词：快手、Kuaishou、kwai、快手搜索、快手评论、快手博主。用户要查快手视频、评论、爆款选题、竞品监控、KOL 筛选或评论舆情时使用；抖音、小红书、B站、微博、公众号不要用本技能。"
 license: MIT
 version: 1.1.4
+display_name: "快手内容详情数据｜关键词搜索·视频明细·详情字段·互动数据"
+display_name_en: "Kuaishou Detail"
+description_zh: "快手内容详情公开数据（只读）：关键词搜视频（综合/最多点赞/最新排序、时间筛选），返回 caption 文案、内容 ID、timestamp 发布时间、时长、作者与互动数等逐条视频明细字段；博主作品列表与视频评论，输出结构化 JSON。无需登录、不写操作；按量 Token 单次最多 10000 条，包月搜索 ≤30、作品 ≤50、评论 ≤60，超限返回 PLAN_LIMIT。"
+description_en: "Read-only Kuaishou public content-detail data: keyword video search with sorting and time filters, returning caption text, content ID, timestamp, duration, author and engagement counters as per-video detail fields in structured JSON; plus a creator's post list and video comments. No login, no posting; up to 10,000 rows per metered call, monthly caps 30 searches / 50 posts / 60 comments (PLAN_LIMIT)."
+author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
     primaryEnv: GUAIKEI_API_TOKEN
